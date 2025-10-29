@@ -1,0 +1,68 @@
+========================================
+ SneakPeak - Quick Start Guide
+========================================
+
+FIRST TIME SETUP:
+-----------------
+1. Make sure XAMPP Apache & MySQL are running
+2. Double-click: SETUP.bat
+3. Wait for installation to complete
+4. Server will start automatically
+
+STARTING THE SERVER (After Setup):
+----------------------------------
+Double-click: START_SERVER.bat
+
+WEBSITE ACCESS:
+--------------
+Homepage: http://localhost:8000
+Admin Panel: http://localhost:8000/admin/dashboard
+
+LOGIN CREDENTIALS:
+-----------------
+Admin:
+  Email: admin@sneakpeak.com
+  Password: password
+
+Customer:
+  Email: customer@example.com
+  Password: password
+
+REQUIREMENTS:
+------------
+Before running SETUP.bat, make sure you have:
+1. XAMPP installed (with PHP & MySQL)
+2. Composer installed (https://getcomposer.org/)
+3. Node.js installed (https://nodejs.org/)
+
+TROUBLESHOOTING:
+---------------
+If you get "composer not found":
+  - Install Composer from https://getcomposer.org/
+  - Restart your computer after installation
+
+If you get "npm not found":
+  - Install Node.js from https://nodejs.org/
+  - Restart your computer after installation
+
+If database connection fails:
+  - Make sure XAMPP MySQL is running
+  - Check .env file has correct database settings
+
+MANUAL SETUP (If SETUP.bat fails):
+----------------------------------
+1. composer install
+2. npm install
+3. copy .env.example .env
+4. php artisan key:generate
+5. Create database: sneakpeak
+6. php artisan migrate:fresh --seed
+7. npm run build
+8. php artisan storage:link
+9. php artisan serve
+
+========================================
+Need Help? Check the documentation files:
+- README.md
+- INSTALLATION_GUIDE.md
+========================================
